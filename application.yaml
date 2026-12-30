@@ -22,7 +22,7 @@ management:
     enable: true
  tracing:
   sampling:
-   probability: 1.o
+   probability: 1.0
  opentelemetry:
   tracing:
    export:
