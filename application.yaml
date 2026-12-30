@@ -23,3 +23,8 @@ management:
  tracing:
   sampling:
    probability: 1.o
+ opentelemetry:
+  tracing:
+   export:
+    otlp:
+     endpoint: http://localhost:4318/v1/traces
