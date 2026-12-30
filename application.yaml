@@ -11,3 +11,12 @@ spring:
     format_sql: true
   hibernate:
    ddl-auto: update
+management:
+ endpoints:
+  web:
+   exposure:
+    include: '*'
+ prometheus:
+  metrics:
+   export:
+    enable: true
